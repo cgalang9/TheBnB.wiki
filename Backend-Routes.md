@@ -28,7 +28,18 @@
 * POST `/api/spots/` - Create a Spot
 * POST `/api/reviews/:reviewId/images` - Add an Image to a Review based on the Review's id
 * PUT `/api/reviews/:reviewId` - Edit a Review
-* DELETE /api/reviews/:reviewId` - Delete a Review
+* DELETE `/api/reviews/:reviewId` - Delete a Review
 
 ## `bookings`
+* GET `/api/bookings/current` - Get all of the Current User's Bookings
+* GET `/api/spots/:spotId/bookings` - Get all Bookings for a Spot based on the Spot's id
+* POST `/api/spots/:spotId/bookings` - Create a Booking from a Spot based on the Spot's id
+* GET `/api/spots/:spotId/reviews` - Get all Reviews by a Spot's id
+* PUT `/api/bookings/:bookingId` - Edit a Booking
+* DELETE `/api/bookings/:bookingId` - Delete a Booking
+
+## `images`
+* DELETE `/api/spot-images/:imageId` - Delete a Spot Image
+* DELETE `/api/review-images/:imageId` - Delete a Review Image
+
 
