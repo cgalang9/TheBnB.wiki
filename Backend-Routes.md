@@ -21,3 +21,14 @@
 * PUT `/api/spots/:spotId` - Edit a Spot
 * DELETE `/api/spots/:spotId` - Delete a Spot
 
+## `reviews`
+* GET `/api/reviews/current` - Get all Reviews of the Current User
+* GET `/api/spots/:spotId/reviews` - Get all Reviews by a Spot's id
+* POST `/api/spots/:spotId/reviews` - Create a Review for a Spot based on the Spot's id
+* POST `/api/spots/` - Create a Spot
+* POST `/api/reviews/:reviewId/images` - Add an Image to a Review based on the Review's id
+* PUT `/api/reviews/:reviewId` - Edit a Review
+* DELETE /api/reviews/:reviewId` - Delete a Review
+
+## `bookings`
+
