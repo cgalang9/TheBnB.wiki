@@ -5,6 +5,6 @@ The BnB is a clone of AirBnB, which is an online marketplace that allows users t
 
 [TheBnB](https://cg-airbnb-clone.herokuapp.com/)
 
-* [MVP List](https://github.com/cgalang9/API-project/wiki/MVP-list)
-* [Schema](https://github.com/cgalang9/API-project/wiki/Schema)
-* [Backend Routes](https://github.com/cgalang9/API-project/wiki/Backend-Routes)
+* [Database Schema](https://github.com/cgalang9/API-project/wiki/Schema)
+* [Features List](https://github.com/cgalang9/API-project/wiki/Features-list)
+* [API Routes](https://github.com/cgalang9/API-project/wiki/Backend-Routes)
