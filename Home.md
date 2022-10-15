@@ -1,9 +1,9 @@
 Welcome to the API-project wiki!
+The BnB is a clone of AirBnB, which is an online marketplace that allows users to list their homes or properties for short term rent to people worldwide.
 
+# TheBnB Design Documents
 
-# RentBnB Design Documents
-
-[RentBnB](https://cg-airbnb-clone.herokuapp.com/)
+[TheBnB](https://cg-airbnb-clone.herokuapp.com/)
 
 * [MVP List](https://github.com/cgalang9/API-project/wiki/MVP-list)
 * [Schema](https://github.com/cgalang9/API-project/wiki/Schema)
