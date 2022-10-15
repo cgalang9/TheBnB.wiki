@@ -9,10 +9,9 @@
 * Users can create a new spot.
 * Users can see details of spot by clicking tile
 
-### Bookings
-* Users can see all their current bookings
-* Users can make bookings on the spot details page
-* Only logged in users can make reservations
-* Bookings can only be made if there are no conflict dates with other bookings
-* Users can delete or edit any of their current bookings
+### Reviews
+* Users can post reviews on spots
+* Users can delete and update their reviews
+* Users can see all reviews of a spot
+* Users can see number of reviews and average star rating of a spot
 
