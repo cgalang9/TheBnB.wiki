@@ -1,5 +1,5 @@
 ### User Authentication (10/14/2022)
-* Users can sign up, sign in and log out
+* Users can sign up, sign in and log out from navigation bar
 * Users can't use certain features without logging in
 
 ### Spots
@@ -11,7 +11,9 @@
 
 ### Reviews
 * Users can post reviews on spots
-* Users can delete and update their reviews
+* User can see all reviews they have created on a current user's reviews page
+* Users can delete and update all reviews they have created
+* Users can not edit or delete reviews that they have not created
 * Users can see all reviews of a spot
 * Users can see number of reviews and average star rating of a spot
 
