@@ -1,5 +1,4 @@
-Welcome to the API-project wiki!
-The BnB is a clone of AirBnB, which is an online marketplace that allows users to list their homes or properties for short term rent to other users.
+Welcome to the TheBnB wiki!
 
 # TheBnB Design Documents
 
