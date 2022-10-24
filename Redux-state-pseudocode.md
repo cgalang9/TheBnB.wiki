@@ -14,13 +14,27 @@ store = {
     }
   },
   reviews: {
-    Reviews: {[
-      reviewData,
+    reviewData,
       User: {
-        userData,
+        userData
       },
-      ReviewImages: [imagesData],
-    ]}
-     }
+      Spot: { 
+        spotData 
+      },
+      ReviewImages: [reviewImagesData],
+     },
+  currentSpotReviews: {
+    currentSpotReviewsData,
+      User: {
+        userData
+      },
+      ReviewImages: [reviewImagesData],
+     },
+  booking: { 
+    bookingData,
+    Spot: { 
+     spotData 
+    }
+  }
 };
 `
