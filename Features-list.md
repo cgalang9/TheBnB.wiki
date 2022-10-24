@@ -1,4 +1,4 @@
-### User Authentication (10/14/2022)
+### User Authentication 
 * Users can sign up, sign in and log out from navigation bar
 * Users can't use certain features without logging in
 
@@ -17,3 +17,9 @@
 * Users can see all reviews of a spot
 * Users can see number of reviews and average star rating of a spot
 
+### Bookings
+* Users create a booking on from a create a booking form that displays on the spot details page
+* All of the current and past bookings of the current user displays on the trip page which is accessible from the drop down menu 
+* Users can not book a spot which they own
+* Users can delete and update all bookings they have created
+* Users can not delete and update past bookings or bookings of other users
